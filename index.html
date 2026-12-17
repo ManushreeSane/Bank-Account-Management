@@ -1,0 +1,43 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Bank Account Management</title>
+    <link rel="stylesheet" href="BankAccount.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <h1>Bank Account Management</h1>
+
+        <h3>Account Holder: Manushree</h3>
+        <h3>Account Number: 1234567890</h3>
+
+        <div class="balance">
+            <h2>Account Balance</h2>
+            <h1 id="balance">₹10000</h1>
+        </div>
+
+        <div class="operations">
+            <input type="number" id="amount"
+                   placeholder="Enter Amount" min="0.01" step="0.01">
+
+            <button onclick="deposit()">Deposit Money</button>
+
+            <button onclick="withdraw()">Withdraw Money</button>
+
+            <button onclick="checkBalance()">Check Balance</button>
+        </div>
+
+        <h3>Transaction History</h3>
+        <ul id="history"></ul>
+
+        <p id="message"></p>
+
+    </div>
+
+    <script src="Script.js"></script>
+
+</body>
+</html>
